@@ -3,6 +3,21 @@ entries:
   linkwarden:
   - apiVersion: v2
     appVersion: v2.9.3
+    created: "2026-12-09T08:53:17.799397843Z"
+    dependencies:
+    - condition: postgres.enabled
+      name: postgresql
+      repository: https://charts.bitnami.com/bitnami
+      version: 16.4.5
+    description: A Helm chart for Kubernetes
+    digest: e3b49184c5409db1c6e74e569e8f24525877cbadb4d135d6af4af0f9fb8790cb
+    name: linkwarden
+    type: application
+    urls:
+    - https://github.com/soubenz/linkwarden-helm-chart/releases/download/linkwarden-1.0.2/linkwarden-1.0.2.tgz
+    version: 1.0.2
+  - apiVersion: v2
+    appVersion: v2.9.3
     created: "2025-04-11T13:20:10.014270898Z"
     dependencies:
     - condition: postgres.enabled
@@ -151,4 +166,4 @@ entries:
     urls:
     - https://github.com/soubenz/linkwarden-helm-chart/releases/download/linkwarden-0.1.0/linkwarden-0.1.0.tgz
     version: 0.1.0
-generated: "2025-04-11T13:20:10.014320421Z"
+generated: "2026-12-09T08:53:17.799439946Z"
