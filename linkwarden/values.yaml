@@ -66,6 +66,21 @@ ingress:
   #    hosts:
   #      - chart-example.local
 
+
+# Probes. The timeout is 5s: with Kubernetes' 1s default the kubelet restarted a healthy pod
+# whenever the node was busy. Replace a block to change it.
+livenessProbe:
+  httpGet:
+    path: /
+    port: http
+  timeoutSeconds: 5
+  failureThreshold: 5
+readinessProbe:
+  httpGet:
+    path: /
+    port: http
+  timeoutSeconds: 5
+
 resources:
   limits:
     memory: 4Gi
